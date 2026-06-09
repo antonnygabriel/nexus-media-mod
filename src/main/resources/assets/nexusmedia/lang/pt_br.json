@@ -1,0 +1,13 @@
+{
+  "key.nexusmedia.toggle_overlay": "Mostrar/ocultar overlay",
+  "key.nexusmedia.open_settings": "Abrir Ajustes (tema/tamanho/posicao)",
+  "key.nexusmedia.open_panel": "Abrir painel (tocando/controles/Spotify)",
+  "key.nexusmedia.cycle_theme": "Trocar tema (claro/escuro/auto)",
+  "key.nexusmedia.play_pause": "Play / Pause",
+  "key.nexusmedia.next": "Proxima musica",
+  "key.nexusmedia.prev": "Musica anterior",
+  "key.nexusmedia.vol_up": "Aumentar volume",
+  "key.nexusmedia.vol_down": "Diminuir volume",
+  "key.nexusmedia.mute": "Mutar",
+  "key.categories.Nexus Media": "Nexus Media"
+}

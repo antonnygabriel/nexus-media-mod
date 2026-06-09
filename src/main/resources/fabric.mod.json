@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "nexusmedia",
+  "version": "${version}",
+  "name": "Nexus Media",
+  "description": "Veja e controle a música do seu PC (ou do Spotify) dentro do Minecraft: overlay com capa, equalizador reativo, barra de progresso, busca no Spotify, vários temas (Liquid Glass, Neon, Aurora, Hotbar) e notificações. Só Windows; nada extra precisa ser instalado.",
+  "authors": [
+    "anton"
+  ],
+  "contact": {
+    "sources": "https://github.com/anton/nexus-media-mod",
+    "issues": "https://github.com/anton/nexus-media-mod/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/nexusmedia/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.nexus.media.NexusMediaMod"
+    ],
+    "client": [
+      "com.nexus.media.client.NexusMediaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

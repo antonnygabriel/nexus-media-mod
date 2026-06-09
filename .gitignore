@@ -1,0 +1,27 @@
+# Gradle / build do mod
+.gradle/
+build/
+dist/
+
+# Build do helper C#
+helper-csharp/bin/
+helper-csharp/obj/
+
+# Helper compilado (artefato de build — gere a partir de helper-csharp/)
+src/main/resources/helper/*.exe
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+*.ipr
+*.iws
+*.launch
+
+# Run do Minecraft em dev
+run/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini

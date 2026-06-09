@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- WinExe: nao abre janela de console; stdin/stdout continuam via pipes do processo pai -->
+    <OutputType>WinExe</OutputType>
+    <!-- TargetFramework com versao do Windows habilita as projecoes WinRT (Windows.Media.Control) -->
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>nexus-media-helper</AssemblyName>
+    <RootNamespace>NexusMediaHelper</RootNamespace>
+    <!-- Sem janela de console -->
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+</Project>

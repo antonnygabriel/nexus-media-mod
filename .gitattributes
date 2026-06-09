@@ -1,0 +1,15 @@
+# Normaliza quebras de linha
+* text=auto eol=lf
+
+# Scripts Windows mantêm CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# gradlew precisa ser LF (executa em Linux/Mac)
+gradlew text eol=lf
+
+# Binários
+*.jar binary
+*.png binary
+*.exe binary
+*.ico binary

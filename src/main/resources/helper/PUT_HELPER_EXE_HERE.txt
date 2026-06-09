@@ -1,0 +1,11 @@
+Coloque aqui o arquivo "nexus-media-helper.exe" gerado pelo projeto C# (pasta helper-csharp).
+
+Como gerar:
+  cd helper-csharp
+  dotnet publish -c Release
+
+O exe vai aparecer em:
+  helper-csharp/bin/Release/net8.0-windows10.0.19041.0/win-x64/publish/nexus-media-helper.exe
+
+Copie esse arquivo para esta pasta (src/main/resources/helper/) com o nome
+"nexus-media-helper.exe" ANTES de buildar o mod com o Gradle.

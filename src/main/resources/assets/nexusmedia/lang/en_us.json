@@ -1,0 +1,13 @@
+{
+  "key.nexusmedia.toggle_overlay": "Show/hide overlay",
+  "key.nexusmedia.open_settings": "Open settings (theme/size/position)",
+  "key.nexusmedia.open_panel": "Open panel (now playing/controls/Spotify)",
+  "key.nexusmedia.cycle_theme": "Cycle theme (light/dark/auto)",
+  "key.nexusmedia.play_pause": "Play / Pause",
+  "key.nexusmedia.next": "Next track",
+  "key.nexusmedia.prev": "Previous track",
+  "key.nexusmedia.vol_up": "Volume up",
+  "key.nexusmedia.vol_down": "Volume down",
+  "key.nexusmedia.mute": "Mute",
+  "key.categories.Nexus Media": "Nexus Media"
+}
